@@ -277,8 +277,20 @@ if (isPromptVague(prompt)) {
         
         // Simulate AI generation (replace with actual API call)
        (async () => {
-    const data = await generateGameFromAPI(prompt);
+       const data = await generateGameFromAPI(prompt);
 
+// Hide loading overlay
+       if (loadingOverlay) {
+               loadingOverlay.classList.remove('active');
+           }          
+
+             generateBtn.disabled = false;
+             generateBtn.textContent = "Generate Experience";
+
+    if (!data || !data.engine || !data.schema) {
+    alert("Invalid response received from backend.");
+    return;
+}
     // Hide loading overlay
     if (loadingOverlay) {
         loadingOverlay.classList.remove('active');
@@ -468,13 +480,21 @@ async function generateGameFromAPI(prompt) {
 
         return await response.json();
     } catch (error) {
-        console.error(error);
-        alert("Failed to generate game");
-        return null;
+
+    if (loadingOverlay) {
+        loadingOverlay.classList.remove('active');
     }
+
+    generateBtn.disabled = false;
+    generateBtn.textContent = "Generate Experience";
+
+    console.error(error);
+    alert("Failed to generate game");
+    return null;
+}
 }
 
-
+// Handle loading state on API failure 
 
 // ==================== PERFORMANCE MONITORING ====================
 if ('performance' in window) {
