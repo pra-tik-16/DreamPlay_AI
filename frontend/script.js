@@ -457,11 +457,11 @@ async function generateGameFromAPI(prompt) {
             headers: {
                 'Content-Type': 'application/json',
             },
-            body: JSON.stringify({
-                prompt: prompt
-            })
+           body: JSON.stringify({
+               prompt: prompt.trim()
+          })
         });
-        
+    
     if (!response.ok) {
             throw new Error("Backend error");
         }
