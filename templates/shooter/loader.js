@@ -33,7 +33,7 @@ function normalizeSchema(raw) {
         environment:     raw.environment || raw.environment_hint || "forest",
     };
 }
-
+//try it before it
 function tryLoad(src) {
     return new Promise(resolve => {
         const img   = new Image();
