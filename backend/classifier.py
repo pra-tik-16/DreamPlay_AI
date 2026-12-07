@@ -22,7 +22,7 @@ ENTITY_FAMILIES = {
     "bird_family": [
         "parrot","dove","eagle","crow","pigeon","hawk",
         "flamingo","penguin","owl","hummingbird","pelican",
-        "toucan","seagull","vulture","bat"
+        "toucan","seagull","vulture","bat","peacock","sparrow"
     ],
     "character_family": [
         "soldier","ninja","knight","pirate","viking","cowboy",
@@ -56,7 +56,7 @@ ENTITY_FAMILIES = {
     ],
     "weapon_family": [
         "gun","rifle","pistol","sniper","shotgun",
-        "laser","bow","cannon","crossbow","flamethrower"
+        "laser","bow","cannon","crossbow","flamethrower","knife"
     ],
     "environment_family": [
         "forest","space","desert","city","ocean","jungle",
