@@ -8,8 +8,8 @@ var config = {
         matter: {
             debug: false,
             gravity: {
-                x: 0,
-                y: 0
+                x: 1,
+                y: 1
             }
         }
     },
